@@ -29,10 +29,10 @@ export default function Home() {
 
         <ImagesTabs />
 
-        <section className="border-t bg-white py-24">
+        <section className="border-t  bg-white py-24">
           <div className="container mx-auto px-4">
             <div className="grid gap-12 md:grid-cols-3">
-              <div className="flex flex-col">
+              <div className="flex justify-center flex-col">
 
                 <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10">
                   <Briefcase className="h-6 w-6 text-primary" />
